@@ -1,0 +1,26 @@
+JOB TITLE: Senior AI & Python Backend Engineer
+LOCATION: Remote, USA
+EXPERIENCE REQUIRED: 5+ Years
+EDUCATION REQUIRED: Bachelor's Degree in Computer Science, Software Engineering, or equivalent fields. Master's or PhD preferred.
+
+ABOUT THE ROLE:
+We are looking for a Senior AI & Python Backend Engineer to join our growing AI Agent platform team. You will build highly scalable APIs, design agentic workflows, integrate state-of-the-art LLMs, and optimize information extraction systems.
+
+REQUIRED SKILLS:
+- Core Languages: Python, SQL
+- Libraries & Frameworks: FastAPI, Django, PyTorch, scikit-learn, pandas, numpy
+- AI & LLMs: OpenAI API, Groq, LangChain, LlamaIndex, RAG (Retrieval-Augmented Generation)
+- Data Stores: PostgreSQL, Vector Databases (Chroma, Pinecone, pgvector)
+- Tools & Devops: Docker, Git, AWS, CI/CD pipelines
+- Strong communication, system design, and software engineering practices.
+
+PREFERRED SKILLS:
+- Experience with Kubernetes and container orchestration.
+- Publications in NLP or deep learning.
+- Knowledge of sentence-transformers and semantic search models.
+
+DUTIES & RESPONSIBILITIES:
+- Design and deploy production-grade LLM applications and agentic systems.
+- Build and optimize API services with Python/FastAPI.
+- Implement vector search, custom embedding pipelines, and semantic search.
+- Collaborate with product managers and frontend teams to deliver clean AI features.

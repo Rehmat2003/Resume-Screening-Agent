@@ -1,0 +1,30 @@
+Liam O'Connor
+Email: liam.oconnor@frontend-studios.com | Phone: +1 (555) 678-9012
+Address: New York, NY
+
+=== SUMMARY ===
+Creative Frontend Developer with 5 years of experience building beautiful, responsive, and accessible web interfaces. Expert in React, TypeScript, and modern CSS frameworks. Experienced with UI/UX prototyping and Webpack.
+
+=== EXPERIENCE ===
+Senior Frontend Developer at PixelPerfect (2021 - Present)
+- Re-architected front-end design system using React and styled-components.
+- Optimized web assets reducing page loading times by 40%.
+- Collaborated with UI/UX designers to translate Figma frames into responsive code.
+
+Frontend Engineer at WebCraft (2019 - 2021)
+- Programmed interactive dashboards using Vue.js and TypeScript.
+- Integrated RESTful APIs with Axios and handled client state using Vuex.
+
+=== EDUCATION ===
+Bachelor of Fine Arts in Web Design - Rochester Institute of Technology (2019)
+
+=== SKILLS ===
+HTML, CSS, JavaScript, TypeScript, React, Vue.js, Git, UI/UX, Figma, TailwindCSS, Webpack, Responsive Design
+
+=== PROJECTS ===
+DashBoardX: Client analytics portal built in React and TailwindCSS.
+DrawFlow: Online digital canvas utilizing HTML5 and JavaScript.
+
+=== CERTIFICATIONS ===
+Certified Web Accessibility Specialist (IAAP)
+

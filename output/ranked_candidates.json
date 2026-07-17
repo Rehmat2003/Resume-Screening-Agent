@@ -1,0 +1,1182 @@
+[
+    {
+        "file_name": "candidate_1_dr_sarah_jenkins.pdf",
+        "name": "Dr. Sarah Jenkins",
+        "email": "sarah.jenkins@ai-research.io",
+        "phone": "+1 (555) 019-2834",
+        "skills": [
+            "AWS",
+            "ChromaDB",
+            "Django",
+            "Docker",
+            "FastAPI",
+            "Git",
+            "Groq",
+            "Jenkins",
+            "Kubernetes",
+            "LangChain",
+            "NLP",
+            "OpenAI",
+            "Pinecone",
+            "PyTorch",
+            "Python",
+            "RAG",
+            "SQL",
+            "deep learning",
+            "machine learning",
+            "numpy",
+            "pandas",
+            "pgvector",
+            "scikit-learn",
+            "semantic search",
+            "sentence-transformers",
+            "vector database"
+        ],
+        "experience_years": 8.0,
+        "education": {
+            "level": 5,
+            "degree": "PhD",
+            "text": "PhD / Doctorate"
+        },
+        "certifications": [
+            "AWS",
+            "Docker",
+            "Kubernetes",
+            "NVIDIA"
+        ],
+        "projects": [
+            "SearchCore: Semantic search engine utilizing sentence-transformers for real-time document retrieval.",
+            "AgenticFlow: Custom workflow orchestrator for multi-agent LLM systems."
+        ],
+        "raw_text": "Dr. Sarah Jenkins\nEmail: sarah.jenkins@ai-research.io | Phone: +1 (555) 019-2834 | Address: San Francisco, CA\nSUMMARY\nSenior AI Research Engineer with a PhD in Computer Science and 6 years of industry experience building generative\nAI applications. Expert in PyTorch, NLP, LangChain, RAG systems, and Vector Databases. Highly proficient in Python\nand database optimization.\nEXPERIENCE\nLead AI Engineer at AgenticLabs (2022 - Present)\n- Developed a custom RAG chatbot reducing customer support load by 45%.\n- Built vector indexing pipelines using pgvector and Pinecone.\n- Supervised 3 junior engineers and structured deployment pipelines using Docker and Kubernetes on AWS.\nMachine Learning Engineer at NeuralCore (2018 - 2022)\n- Designed and trained transformers models for text summarization.\n- Implemented FastAPI backend APIs handling over 10M daily requests.\n- Optimized PyTorch model training times by 35% using distributed computing.\nEDUCATION\nPhD in Computer Science (Specialization in NLP) - Stanford University (2018)\nBachelor of Science in Computer Science - UC Berkeley (2014)\nSKILLS\nPython, PyTorch, scikit-learn, pandas, numpy, SQL, FastAPI, Django, OpenAI, Groq, LangChain, RAG, ChromaDB,\nPinecone, Docker, Git, AWS, Kubernetes\nPROJECTS\nSearchCore: Semantic search engine utilizing sentence-transformers for real-time document retrieval.\nAgenticFlow: Custom workflow orchestrator for multi-agent LLM systems.\nCERTIFICATIONS\nAWS Certified Solutions Architect\nNVIDIA Deep Learning Institute Specialist\n\n",
+        "final_score": 82.63,
+        "semantic_score": 75.99,
+        "skill_match_score": 85.19,
+        "skill_match_info": {
+            "score": 85.19,
+            "matched": [
+                "AWS",
+                "Django",
+                "Docker",
+                "FastAPI",
+                "Git",
+                "Groq",
+                "Kubernetes",
+                "LangChain",
+                "NLP",
+                "OpenAI",
+                "Pinecone",
+                "PyTorch",
+                "Python",
+                "RAG",
+                "SQL",
+                "deep learning",
+                "numpy",
+                "pandas",
+                "pgvector",
+                "scikit-learn",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "missing": [
+                "CI/CD",
+                "LlamaIndex",
+                "PostgreSQL",
+                "Scala"
+            ],
+            "extra": [
+                "ChromaDB",
+                "Jenkins",
+                "machine learning"
+            ]
+        },
+        "experience_score": 100.0,
+        "education_score": 100.0,
+        "rank": 1,
+        "llm_analysis": {
+            "summary": "Dr. Sarah Jenkins is a professional presenting 8.0 years of experience and holding a PhD / Doctorate. They exhibit a key skill set in AWS, ChromaDB, Django, Docker and are evaluated as a 'Strongly Recommend' candidate for the Senior AI & Python Backend Engineer position.",
+            "strengths": [
+                "Demonstrates proficiency in key required skills: AWS, Django, Docker, FastAPI.",
+                "Meets or exceeds the required experience threshold with 8.0 years of relevant tenure.",
+                "Educational qualifications align with expectations, holding a PhD / Doctorate.",
+                "Holds valuable professional credentials: AWS, Docker."
+            ],
+            "weaknesses": [
+                "Lacks explicit mention of key required skills: CI/CD, LlamaIndex, PostgreSQL."
+            ],
+            "missing_skills": [
+                "CI/CD",
+                "LlamaIndex",
+                "PostgreSQL",
+                "Scala"
+            ],
+            "recommendation": "Strongly Recommend",
+            "reasoning": "The candidate is an exceptional match with a final score of 82.63%. They possess a robust set of overlapping skills (AWS, Django, Docker, FastAPI, Git) and have 8.0 years of experience, exceeding or meeting the job description requirements. Their background indicates they can hit the ground running with minimal training."
+        }
+    },
+    {
+        "file_name": "candidate_10_vikram_malhotra.pdf",
+        "name": "Vikram Malhotra",
+        "email": "vikram.malhotra@ml-labs.org",
+        "phone": "+1 (555) 876-5432",
+        "skills": [
+            "AWS",
+            "ChromaDB",
+            "Docker",
+            "FastAPI",
+            "Git",
+            "Groq",
+            "LangChain",
+            "NLP",
+            "OpenAI",
+            "Pinecone",
+            "PostgreSQL",
+            "PyTorch",
+            "Python",
+            "RAG",
+            "SQL",
+            "deep learning",
+            "machine learning",
+            "numpy",
+            "pandas",
+            "pgvector",
+            "scikit-learn",
+            "semantic search",
+            "sentence-transformers",
+            "vector database"
+        ],
+        "experience_years": 6.0,
+        "education": {
+            "level": 4,
+            "degree": "Master",
+            "text": "Master's Degree"
+        },
+        "certifications": [
+            "AWS",
+            "Docker"
+        ],
+        "projects": [
+            "AgentChat: Orchestration library for connecting LLMs to PostgreSQL.",
+            "NLP-Pipeline: Core preprocessing and embedding library using sentence-transformers."
+        ],
+        "raw_text": "Vikram Malhotra\nEmail: vikram.malhotra@ml-labs.org | Phone: +1 (555) 876-5432 | Address: San Jose, CA\nSUMMARY\nSenior ML & AI Engineer with 6 years of experience. Expert in deep learning, NLP, transformer architectures, and RAG\nsystems. Deployed multi-agent systems using LangChain and FastAPI in containerized environments.\nEXPERIENCE\nAI Solutions Architect at Apex Intelligence (2021 - Present)\n- Architected an automated document summarization pipeline using LangChain, Groq, and Pinecone.\n- Developed and scaled Python microservices using FastAPI and Docker.\n- Maintained pgvector database clusters for vector-based semantic search.\nML Engineer at VisionAI (2018 - 2021)\n- Designed and trained deep learning models in PyTorch for classification tasks.\n- Cleaned and prepared large datasets using pandas, NumPy, and scikit-learn.\n- Deployed production ML models on AWS SageMaker.\nEDUCATION\nMaster of Science in Computer Science - San Jose State University (2018)\nBachelor of Technology in Computer Science - IIT Bombay (2016)\nSKILLS\nPython, PyTorch, scikit-learn, pandas, numpy, SQL, PostgreSQL, FastAPI, Docker, AWS, Git, OpenAI, Groq,\nLangChain, RAG, ChromaDB, Pinecone, pgvector, Git\nPROJECTS\nAgentChat: Orchestration library for connecting LLMs to PostgreSQL.\nNLP-Pipeline: Core preprocessing and embedding library using sentence-transformers.\nCERTIFICATIONS\nAWS Certified Machine Learning - Specialty\n\n",
+        "final_score": 76.19,
+        "semantic_score": 69.82,
+        "skill_match_score": 81.48,
+        "skill_match_info": {
+            "score": 81.48,
+            "matched": [
+                "AWS",
+                "Docker",
+                "FastAPI",
+                "Git",
+                "Groq",
+                "LangChain",
+                "NLP",
+                "OpenAI",
+                "Pinecone",
+                "PostgreSQL",
+                "PyTorch",
+                "Python",
+                "RAG",
+                "SQL",
+                "deep learning",
+                "numpy",
+                "pandas",
+                "pgvector",
+                "scikit-learn",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "missing": [
+                "CI/CD",
+                "Django",
+                "Kubernetes",
+                "LlamaIndex",
+                "Scala"
+            ],
+            "extra": [
+                "ChromaDB",
+                "machine learning"
+            ]
+        },
+        "experience_score": 100.0,
+        "education_score": 80.0,
+        "rank": 2,
+        "llm_analysis": {
+            "summary": "Vikram Malhotra is a professional presenting 6.0 years of experience and holding a Master's Degree. They exhibit a key skill set in AWS, ChromaDB, Docker, FastAPI and are evaluated as a 'Shortlist' candidate for the Senior AI & Python Backend Engineer position.",
+            "strengths": [
+                "Demonstrates proficiency in key required skills: AWS, Docker, FastAPI, Git.",
+                "Meets or exceeds the required experience threshold with 6.0 years of relevant tenure.",
+                "Holds valuable professional credentials: AWS, Docker."
+            ],
+            "weaknesses": [
+                "Lacks explicit mention of key required skills: CI/CD, Django, Kubernetes.",
+                "Education level (Master's Degree) does not meet the preferred requirement."
+            ],
+            "missing_skills": [
+                "CI/CD",
+                "Django",
+                "Kubernetes",
+                "LlamaIndex",
+                "Scala"
+            ],
+            "recommendation": "Shortlist",
+            "reasoning": "The candidate is a strong fit with a score of 76.19%. They match several core skill requirements and demonstrate solid experience (6.0 years). Minor gaps in specific technologies (missing: CI/CD, Django) can be addressed during onboarding or a technical interview."
+        }
+    },
+    {
+        "file_name": "candidate_3_david_chen.docx",
+        "name": "David Chen",
+        "email": "david.chen@ml-insights.com",
+        "phone": "+1 (555) 456-7890",
+        "skills": [
+            "Docker",
+            "FastAPI",
+            "Git",
+            "Kubernetes",
+            "NLP",
+            "Pinecone",
+            "PyTorch",
+            "Python",
+            "SQL",
+            "deep learning",
+            "machine learning",
+            "numpy",
+            "pandas",
+            "pgvector",
+            "scikit-learn",
+            "semantic search",
+            "sentence-transformers"
+        ],
+        "experience_years": 4.0,
+        "education": {
+            "level": 4,
+            "degree": "Master",
+            "text": "Master's Degree"
+        },
+        "certifications": [
+            "Docker",
+            "Kubernetes"
+        ],
+        "projects": [
+            "RecruiterMind: Match candidate resumes against JDs using custom embedding similarity.",
+            "NetGraph: Visualization tool for data clusters using Plotly."
+        ],
+        "raw_text": "David Chen\nEmail: david.chen@ml-insights.com | Phone: +1 (555) 456-7890 | Address: Seattle, WA\nSUMMARY\nMachine Learning Engineer with 4 years of experience. Specialist in deep learning, NLP, and model optimization. Proficient in PyTorch, scikit-learn, pandas, NumPy, and embedding models. Strong Python backend skills.\nEXPERIENCE\nML Engineer at SmartSearch Corp (2021 - Present)\n- Built semantic search capabilities using sentence-transformers (all-MiniLM-L6-v2).\n- Deployed production ML models using Docker, Kubernetes, and FastAPI.\n- Created automated validation pipelines for unstructured text data.\nData Analyst at AnalyticsHQ (2020 - 2021)\n- Developed Python scripts for ETL pipelines and data visualization.\n- Performed statistical regression analysis on sales data.\nEDUCATION\nMaster of Science in Data Science - University of Washington (2020)\nBachelor of Science in Mathematics - Western Washington University (2018)\nSKILLS\nPython, PyTorch, scikit-learn, pandas, numpy, SQL, FastAPI, Docker, Kubernetes, Git, sentence-transformers, NLP, Pinecone, pgvector\nPROJECTS\nRecruiterMind: Match candidate resumes against JDs using custom embedding similarity.\nNetGraph: Visualization tool for data clusters using Plotly.\nCERTIFICATIONS\nGoogle Professional Machine Learning Engineer\n",
+        "final_score": 68.31,
+        "semantic_score": 64.09,
+        "skill_match_score": 59.26,
+        "skill_match_info": {
+            "score": 59.26,
+            "matched": [
+                "Docker",
+                "FastAPI",
+                "Git",
+                "Kubernetes",
+                "NLP",
+                "Pinecone",
+                "PyTorch",
+                "Python",
+                "SQL",
+                "deep learning",
+                "numpy",
+                "pandas",
+                "pgvector",
+                "scikit-learn",
+                "semantic search",
+                "sentence-transformers"
+            ],
+            "missing": [
+                "AWS",
+                "CI/CD",
+                "Django",
+                "Groq",
+                "LangChain",
+                "LlamaIndex",
+                "OpenAI",
+                "PostgreSQL",
+                "RAG",
+                "Scala",
+                "vector database"
+            ],
+            "extra": [
+                "machine learning"
+            ]
+        },
+        "experience_score": 100.0,
+        "education_score": 80.0,
+        "rank": 3,
+        "llm_analysis": {
+            "summary": "David Chen is a professional presenting 4.0 years of experience and holding a Master's Degree. They exhibit a key skill set in Docker, FastAPI, Git, Kubernetes and are evaluated as a 'Consider' candidate for the Senior AI & Python Backend Engineer position.",
+            "strengths": [
+                "Demonstrates proficiency in key required skills: Docker, FastAPI, Git, Kubernetes.",
+                "Meets or exceeds the required experience threshold with 4.0 years of relevant tenure.",
+                "Holds valuable professional credentials: Docker, Kubernetes."
+            ],
+            "weaknesses": [
+                "Lacks explicit mention of key required skills: AWS, CI/CD, Django.",
+                "Education level (Master's Degree) does not meet the preferred requirement."
+            ],
+            "missing_skills": [
+                "AWS",
+                "CI/CD",
+                "Django",
+                "Groq",
+                "LangChain",
+                "LlamaIndex",
+                "OpenAI",
+                "PostgreSQL",
+                "RAG",
+                "Scala",
+                "vector database"
+            ],
+            "recommendation": "Consider",
+            "reasoning": "The candidate is a moderate fit with a score of 68.31%. While they show baseline Python development competency, they lack experience in critical gen-AI frameworks or have fewer years of experience (4.0 years) than requested. Recommend a screening call to gauge adaptability."
+        }
+    },
+    {
+        "file_name": "candidate_2_alex_rivera.pdf",
+        "name": "Alex Rivera",
+        "email": "alex.rivera.dev@gmail.com",
+        "phone": "+1 (555) 348-9012",
+        "skills": [
+            "AWS",
+            "Celery",
+            "Django",
+            "Docker",
+            "FastAPI",
+            "Flask",
+            "Git",
+            "LangChain",
+            "OpenAI",
+            "PostgreSQL",
+            "Python",
+            "Redis",
+            "SQL",
+            "Terraform",
+            "numpy",
+            "pandas",
+            "scikit-learn"
+        ],
+        "experience_years": 7.0,
+        "education": {
+            "level": 3,
+            "degree": "Bachelor",
+            "text": "Bachelor's Degree"
+        },
+        "certifications": [
+            "AWS",
+            "Docker"
+        ],
+        "projects": [
+            "FinSight: Financial transactions parser incorporating OpenAI API for classifying expenses.",
+            "SecureGate: OAuth2 authentication server built using FastAPI."
+        ],
+        "raw_text": "Alex Rivera\nEmail: alex.rivera.dev@gmail.com | Phone: +1 (555) 348-9012 | Address: Austin, TX\nSUMMARY\nSenior Python Backend Developer with 7 years of experience. Expert in designing high-performance REST and\nGraphQL APIs using FastAPI, Django, and Flask. Strong experience in cloud deployments (AWS, Docker) and vector\ndatabases.\nEXPERIENCE\nSenior Backend Engineer at CloudTech Systems (2020 - Present)\n- Led migration from monolithic architecture to FastAPI microservices on AWS.\n- Integrated OpenAI API for automatic summary generation of financial records.\n- Designed PostgreSQL databases with complex triggers and optimized search queries.\nPython Developer at WebSolutions Inc (2017 - 2020)\n- Created web platforms using Django, Celery, and Redis.\n- Automated infrastructure provisioning with Terraform and Docker.\nEDUCATION\nBachelor of Science in Software Engineering - University of Texas at Austin (2017)\nSKILLS\nPython, FastAPI, Django, SQL, PostgreSQL, Docker, AWS, Git, OpenAI, LangChain, Redis, Celery, pandas, numpy,\nscikit-learn\nPROJECTS\nFinSight: Financial transactions parser incorporating OpenAI API for classifying expenses.\nSecureGate: OAuth2 authentication server built using FastAPI.\nCERTIFICATIONS\nDocker Certified Associate\n\n",
+        "final_score": 65.73,
+        "semantic_score": 66.84,
+        "skill_match_score": 48.15,
+        "skill_match_info": {
+            "score": 48.15,
+            "matched": [
+                "AWS",
+                "Django",
+                "Docker",
+                "FastAPI",
+                "Git",
+                "LangChain",
+                "OpenAI",
+                "PostgreSQL",
+                "Python",
+                "SQL",
+                "numpy",
+                "pandas",
+                "scikit-learn"
+            ],
+            "missing": [
+                "CI/CD",
+                "Groq",
+                "Kubernetes",
+                "LlamaIndex",
+                "NLP",
+                "Pinecone",
+                "PyTorch",
+                "RAG",
+                "Scala",
+                "deep learning",
+                "pgvector",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "extra": [
+                "Celery",
+                "Flask",
+                "Redis",
+                "Terraform"
+            ]
+        },
+        "experience_score": 100.0,
+        "education_score": 60.0,
+        "rank": 4,
+        "llm_analysis": {
+            "summary": "Alex Rivera is a professional presenting 7.0 years of experience and holding a Bachelor's Degree. They exhibit a key skill set in AWS, Celery, Django, Docker and are evaluated as a 'Consider' candidate for the Senior AI & Python Backend Engineer position.",
+            "strengths": [
+                "Demonstrates proficiency in key required skills: AWS, Django, Docker, FastAPI.",
+                "Meets or exceeds the required experience threshold with 7.0 years of relevant tenure.",
+                "Holds valuable professional credentials: AWS, Docker."
+            ],
+            "weaknesses": [
+                "Lacks explicit mention of key required skills: CI/CD, Groq, Kubernetes.",
+                "Education level (Bachelor's Degree) does not meet the preferred requirement."
+            ],
+            "missing_skills": [
+                "CI/CD",
+                "Groq",
+                "Kubernetes",
+                "LlamaIndex",
+                "NLP",
+                "Pinecone",
+                "PyTorch",
+                "RAG",
+                "Scala",
+                "deep learning",
+                "pgvector",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "recommendation": "Consider",
+            "reasoning": "The candidate is a moderate fit with a score of 65.73%. While they show baseline Python development competency, they lack experience in critical gen-AI frameworks or have fewer years of experience (7.0 years) than requested. Recommend a screening call to gauge adaptability."
+        }
+    },
+    {
+        "file_name": "candidate_4_michael_vance.docx",
+        "name": "Michael Vance",
+        "email": "mvance.dev@yahoo.com",
+        "phone": "+1 (555) 890-1234",
+        "skills": [
+            "AWS",
+            "C",
+            "C++",
+            "CI/CD",
+            "Django",
+            "Docker",
+            "FastAPI",
+            "Git",
+            "Go",
+            "Kubernetes",
+            "Linux",
+            "PostgreSQL",
+            "Python",
+            "Redis",
+            "SQL",
+            "Scala"
+        ],
+        "experience_years": 8.0,
+        "education": {
+            "level": 3,
+            "degree": "Bachelor",
+            "text": "Bachelor's Degree"
+        },
+        "certifications": [
+            "AWS",
+            "Docker",
+            "Kubernetes"
+        ],
+        "projects": [
+            "LogStream: High-throughput log ingestion server written in Go.",
+            "DB-Optimize: Python-based CLI tool to detect performance bottlenecks in PostgreSQL databases."
+        ],
+        "raw_text": "Michael Vance\nEmail: mvance.dev@yahoo.com | Phone: +1 (555) 890-1234 | Address: Chicago, IL\nSUMMARY\nSenior Backend Developer with 8 years of experience. Highly skilled in Go, Python, and SQL databases. Strong experience in scalable architectures, microservices, containerization, and cloud infrastructure.\nEXPERIENCE\nPrincipal Developer at Enterprise Solutions (2019 - Present)\n- Architected Go microservices handling 50k requests per second.\n- Maintained legacy Python/Django projects and optimized SQL queries in PostgreSQL.\n- Spearheaded DevOps practices utilizing GitLab CI/CD, Kubernetes, and AWS.\nBackend Engineer at TradeFlow (2016 - 2019)\n- Programmed trade execution APIs using Python and C++.\n- Configured Redis caches and PostgreSQL database replication.\nEDUCATION\nBachelor of Science in Computer Science - University of Illinois (2015)\nSKILLS\nPython, SQL, PostgreSQL, Docker, AWS, Git, Go, Kubernetes, Redis, Django, FastAPI, Linux, CI/CD\nPROJECTS\nLogStream: High-throughput log ingestion server written in Go.\nDB-Optimize: Python-based CLI tool to detect performance bottlenecks in PostgreSQL databases.\nCERTIFICATIONS\nKubernetes Administrator (CKA)\nAWS Certified Developer\n",
+        "final_score": 64.36,
+        "semantic_score": 67.03,
+        "skill_match_score": 40.74,
+        "skill_match_info": {
+            "score": 40.74,
+            "matched": [
+                "AWS",
+                "CI/CD",
+                "Django",
+                "Docker",
+                "FastAPI",
+                "Git",
+                "Kubernetes",
+                "PostgreSQL",
+                "Python",
+                "SQL",
+                "Scala"
+            ],
+            "missing": [
+                "Groq",
+                "LangChain",
+                "LlamaIndex",
+                "NLP",
+                "OpenAI",
+                "Pinecone",
+                "PyTorch",
+                "RAG",
+                "deep learning",
+                "numpy",
+                "pandas",
+                "pgvector",
+                "scikit-learn",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "extra": [
+                "C",
+                "C++",
+                "Go",
+                "Linux",
+                "Redis"
+            ]
+        },
+        "experience_score": 100.0,
+        "education_score": 60.0,
+        "rank": 5,
+        "llm_analysis": {
+            "summary": "Michael Vance is a professional presenting 8.0 years of experience and holding a Bachelor's Degree. They exhibit a key skill set in AWS, C, C++, CI/CD and are evaluated as a 'Consider' candidate for the Senior AI & Python Backend Engineer position.",
+            "strengths": [
+                "Demonstrates proficiency in key required skills: AWS, CI/CD, Django, Docker.",
+                "Meets or exceeds the required experience threshold with 8.0 years of relevant tenure.",
+                "Holds valuable professional credentials: AWS, Docker."
+            ],
+            "weaknesses": [
+                "Lacks explicit mention of key required skills: Groq, LangChain, LlamaIndex.",
+                "Education level (Bachelor's Degree) does not meet the preferred requirement."
+            ],
+            "missing_skills": [
+                "Groq",
+                "LangChain",
+                "LlamaIndex",
+                "NLP",
+                "OpenAI",
+                "Pinecone",
+                "PyTorch",
+                "RAG",
+                "deep learning",
+                "numpy",
+                "pandas",
+                "pgvector",
+                "scikit-learn",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "recommendation": "Consider",
+            "reasoning": "The candidate is a moderate fit with a score of 64.36%. While they show baseline Python development competency, they lack experience in critical gen-AI frameworks or have fewer years of experience (8.0 years) than requested. Recommend a screening call to gauge adaptability."
+        }
+    },
+    {
+        "file_name": "candidate_6_robert_martinez.pdf",
+        "name": "Robert Martinez",
+        "email": "r.martinez@data-foundry.org",
+        "phone": "+1 (555) 234-5678",
+        "skills": [
+            "AWS",
+            "Airflow",
+            "Apache Airflow",
+            "Apache Kafka",
+            "Apache Spark",
+            "Docker",
+            "Git",
+            "Kafka",
+            "Linux",
+            "PostgreSQL",
+            "Python",
+            "R",
+            "Redshift",
+            "SQL",
+            "Scala",
+            "Snowflake",
+            "Spark"
+        ],
+        "experience_years": 9.0,
+        "education": {
+            "level": 4,
+            "degree": "Master",
+            "text": "Master's Degree"
+        },
+        "certifications": [
+            "AWS",
+            "Docker"
+        ],
+        "projects": [
+            "StreamFlow: Automated Kafka topic replication script tool.",
+            "S3-Loader: Multi-threaded Python utility upload utility."
+        ],
+        "raw_text": "Robert Martinez\nEmail: r.martinez@data-foundry.org | Phone: +1 (555) 234-5678 | Address: Denver, CO\nSUMMARY\nData Engineer with 9 years of experience. Expert in designing ETL pipelines, data warehouses, and streaming\napplications. Strong capabilities in Python, Scala, SQL, Spark, and Kafka. Enthusiastic about robust data systems.\nEXPERIENCE\nLead Data Engineer at DataFoundry (2018 - Present)\n- Developed real-time streaming data ingestion pipelines using Apache Kafka and Spark.\n- Created ETL framework in Python that cut ingestion cycles by 50%.\n- Designed database schemas on Snowflake and AWS Redshift.\nData Engineer at LogiCorp (2015 - 2018)\n- Maintained Hadoop clusters and optimized Spark jobs.\n- Built scheduling systems with Apache Airflow and wrote SQL queries for reporting.\nEDUCATION\nMaster of Science in Information Systems - University of Colorado (2015)\nBachelor of Science in Computer Engineering - Colorado State University (2013)\nSKILLS\nPython, SQL, PostgreSQL, Docker, AWS, Git, Apache Spark, Apache Kafka, Apache Airflow, Snowflake, Redshift,\nScala, Linux\nPROJECTS\nStreamFlow: Automated Kafka topic replication script tool.\nS3-Loader: Multi-threaded Python utility upload utility.\nCERTIFICATIONS\nAWS Big Data Specialty\nSnowflake SnowPro Core\n\n",
+        "final_score": 56.44,
+        "semantic_score": 55.43,
+        "skill_match_score": 25.93,
+        "skill_match_info": {
+            "score": 25.93,
+            "matched": [
+                "AWS",
+                "Docker",
+                "Git",
+                "PostgreSQL",
+                "Python",
+                "SQL",
+                "Scala"
+            ],
+            "missing": [
+                "CI/CD",
+                "Django",
+                "FastAPI",
+                "Groq",
+                "Kubernetes",
+                "LangChain",
+                "LlamaIndex",
+                "NLP",
+                "OpenAI",
+                "Pinecone",
+                "PyTorch",
+                "RAG",
+                "deep learning",
+                "numpy",
+                "pandas",
+                "pgvector",
+                "scikit-learn",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "extra": [
+                "Airflow",
+                "Apache Airflow",
+                "Apache Kafka",
+                "Apache Spark",
+                "Kafka",
+                "Linux",
+                "R",
+                "Redshift",
+                "Snowflake",
+                "Spark"
+            ]
+        },
+        "experience_score": 100.0,
+        "education_score": 80.0,
+        "rank": 6,
+        "llm_analysis": {
+            "summary": "Robert Martinez is a professional presenting 9.0 years of experience and holding a Master's Degree. They exhibit a key skill set in AWS, Airflow, Apache Airflow, Apache Kafka and are evaluated as a 'Consider' candidate for the Senior AI & Python Backend Engineer position.",
+            "strengths": [
+                "Demonstrates proficiency in key required skills: AWS, Docker, Git, PostgreSQL.",
+                "Meets or exceeds the required experience threshold with 9.0 years of relevant tenure.",
+                "Holds valuable professional credentials: AWS, Docker."
+            ],
+            "weaknesses": [
+                "Lacks explicit mention of key required skills: CI/CD, Django, FastAPI.",
+                "Education level (Master's Degree) does not meet the preferred requirement."
+            ],
+            "missing_skills": [
+                "CI/CD",
+                "Django",
+                "FastAPI",
+                "Groq",
+                "Kubernetes",
+                "LangChain",
+                "LlamaIndex",
+                "NLP",
+                "OpenAI",
+                "Pinecone",
+                "PyTorch",
+                "RAG",
+                "deep learning",
+                "numpy",
+                "pandas",
+                "pgvector",
+                "scikit-learn",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "recommendation": "Consider",
+            "reasoning": "The candidate is a moderate fit with a score of 56.44%. While they show baseline Python development competency, they lack experience in critical gen-AI frameworks or have fewer years of experience (9.0 years) than requested. Recommend a screening call to gauge adaptability."
+        }
+    },
+    {
+        "file_name": "candidate_7_chloe_adams.docx",
+        "name": "Chloe Adams",
+        "email": "chloe.adams@student.edu",
+        "phone": "+1 (555) 567-8901",
+        "skills": [
+            "CSS",
+            "Flask",
+            "Git",
+            "HTML",
+            "Java",
+            "JavaScript",
+            "Python",
+            "SQL",
+            "SQLite",
+            "Scrum"
+        ],
+        "experience_years": 2.0,
+        "education": {
+            "level": 3,
+            "degree": "Bachelor",
+            "text": "Bachelor's Degree"
+        },
+        "certifications": [
+            "Scrum"
+        ],
+        "projects": [
+            "TaskBuddy: Simple task manager built in Python using Flask.",
+            "PortfolioWeb: Responsive developer portfolio built using HTML and vanilla CSS."
+        ],
+        "raw_text": "Chloe Adams\nEmail: chloe.adams@student.edu | Phone: +1 (555) 567-8901 | Address: Atlanta, GA\nSUMMARY\nEnthusiastic Junior Software Developer and recent graduate. 1 year of internship experience. Highly motivated to learn backend development. Experienced with Python, HTML/CSS, Git, and SQL basics.\nEXPERIENCE\nSoftware Engineer Intern at AppBuilders (Summer 2023)\n- Wrote unit tests for Python backend applications using pytest.\n- Fixed bugs in web layout using HTML/CSS and JavaScript.\n- Participated in daily scrum stand-ups and code reviews.\nComputer Lab Assistant at Georgia Tech (2021 - 2023)\n- Supported students with debugging Python and Java programming assignments.\nEDUCATION\nBachelor of Science in Computer Science - Georgia Institute of Technology (2023)\nSKILLS\nPython, SQL, Git, HTML, CSS, JavaScript, Flask, pytest, SQLite\nPROJECTS\nTaskBuddy: Simple task manager built in Python using Flask.\nPortfolioWeb: Responsive developer portfolio built using HTML and vanilla CSS.\nCERTIFICATIONS\nPython Institute Certified Associate Python Programmer\n",
+        "final_score": 52.86,
+        "semantic_score": 57.74,
+        "skill_match_score": 11.11,
+        "skill_match_info": {
+            "score": 11.11,
+            "matched": [
+                "Git",
+                "Python",
+                "SQL"
+            ],
+            "missing": [
+                "AWS",
+                "CI/CD",
+                "Django",
+                "Docker",
+                "FastAPI",
+                "Groq",
+                "Kubernetes",
+                "LangChain",
+                "LlamaIndex",
+                "NLP",
+                "OpenAI",
+                "Pinecone",
+                "PostgreSQL",
+                "PyTorch",
+                "RAG",
+                "Scala",
+                "deep learning",
+                "numpy",
+                "pandas",
+                "pgvector",
+                "scikit-learn",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "extra": [
+                "CSS",
+                "Flask",
+                "HTML",
+                "Java",
+                "JavaScript",
+                "SQLite",
+                "Scrum"
+            ]
+        },
+        "experience_score": 100.0,
+        "education_score": 60.0,
+        "rank": 7,
+        "llm_analysis": {
+            "summary": "Chloe Adams is a professional presenting 2.0 years of experience and holding a Bachelor's Degree. They exhibit a key skill set in CSS, Flask, Git, HTML and are evaluated as a 'Consider' candidate for the Senior AI & Python Backend Engineer position.",
+            "strengths": [
+                "Demonstrates proficiency in key required skills: Git, Python, SQL.",
+                "Meets or exceeds the required experience threshold with 2.0 years of relevant tenure.",
+                "Holds valuable professional credentials: Scrum."
+            ],
+            "weaknesses": [
+                "Lacks explicit mention of key required skills: AWS, CI/CD, Django.",
+                "Education level (Bachelor's Degree) does not meet the preferred requirement."
+            ],
+            "missing_skills": [
+                "AWS",
+                "CI/CD",
+                "Django",
+                "Docker",
+                "FastAPI",
+                "Groq",
+                "Kubernetes",
+                "LangChain",
+                "LlamaIndex",
+                "NLP",
+                "OpenAI",
+                "Pinecone",
+                "PostgreSQL",
+                "PyTorch",
+                "RAG",
+                "Scala",
+                "deep learning",
+                "numpy",
+                "pandas",
+                "pgvector",
+                "scikit-learn",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "recommendation": "Consider",
+            "reasoning": "The candidate is a moderate fit with a score of 52.86%. While they show baseline Python development competency, they lack experience in critical gen-AI frameworks or have fewer years of experience (2.0 years) than requested. Recommend a screening call to gauge adaptability."
+        }
+    },
+    {
+        "file_name": "candidate_5_elena_rostova.pdf",
+        "name": "Elena Rostova",
+        "email": "elena.rostova@data-trends.net",
+        "phone": "+1 (555) 789-0123",
+        "skills": [
+            "Git",
+            "PostgreSQL",
+            "Python",
+            "R",
+            "SQL",
+            "Scrum",
+            "machine learning",
+            "numpy",
+            "pandas",
+            "scikit-learn"
+        ],
+        "experience_years": 5.0,
+        "education": {
+            "level": 4,
+            "degree": "Master",
+            "text": "Master's Degree"
+        },
+        "certifications": [
+            "Scrum"
+        ],
+        "projects": [
+            "PulsePredict: Streamlit app simulating customer metrics dynamically.",
+            "ClustBio: Unsupervised genomic clustering package for DNA datasets."
+        ],
+        "raw_text": "Elena Rostova\nEmail: elena.rostova@data-trends.net | Phone: +1 (555) 789-0123 | Address: Boston, MA\nSUMMARY\nData Scientist with 5 years of experience applying machine learning algorithms to solve business problems. Extensive\nexperience with Python, R, SQL, scikit-learn, pandas, and numpy. Passionate about feature engineering and data\nvisualization.\nEXPERIENCE\nLead Data Scientist at MarketPulse (2021 - Present)\n- Developed predictive modeling pipelines for customer churn forecasting.\n- Designed SQL queries and pandas scripts for extraction and data manipulation.\n- Built Streamlit dashboards to showcase predictive models to executives.\nData Scientist at BioMetrics (2019 - 2021)\n- Analyzed clinical trials data using R and Python.\n- Applied unsupervised clustering algorithms to patient genomic datasets.\nEDUCATION\nMaster of Science in Statistics - Boston University (2019)\nBachelor of Science in Biology - Northeastern University (2017)\nSKILLS\nPython, scikit-learn, pandas, numpy, SQL, PostgreSQL, Git, R, Streamlit, Plotly, Tableau, Machine Learning, Statistics\nPROJECTS\nPulsePredict: Streamlit app simulating customer metrics dynamically.\nClustBio: Unsupervised genomic clustering package for DNA datasets.\nCERTIFICATIONS\nProfessional Scrum Master I\n\n",
+        "final_score": 48.65,
+        "semantic_score": 42.44,
+        "skill_match_score": 25.93,
+        "skill_match_info": {
+            "score": 25.93,
+            "matched": [
+                "Git",
+                "PostgreSQL",
+                "Python",
+                "SQL",
+                "numpy",
+                "pandas",
+                "scikit-learn"
+            ],
+            "missing": [
+                "AWS",
+                "CI/CD",
+                "Django",
+                "Docker",
+                "FastAPI",
+                "Groq",
+                "Kubernetes",
+                "LangChain",
+                "LlamaIndex",
+                "NLP",
+                "OpenAI",
+                "Pinecone",
+                "PyTorch",
+                "RAG",
+                "Scala",
+                "deep learning",
+                "pgvector",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "extra": [
+                "R",
+                "Scrum",
+                "machine learning"
+            ]
+        },
+        "experience_score": 100.0,
+        "education_score": 80.0,
+        "rank": 8,
+        "llm_analysis": {
+            "summary": "Elena Rostova is a professional presenting 5.0 years of experience and holding a Master's Degree. They exhibit a key skill set in Git, PostgreSQL, Python, R and are evaluated as a 'Reject' candidate for the Senior AI & Python Backend Engineer position.",
+            "strengths": [
+                "Demonstrates proficiency in key required skills: Git, PostgreSQL, Python, SQL.",
+                "Meets or exceeds the required experience threshold with 5.0 years of relevant tenure.",
+                "Holds valuable professional credentials: Scrum."
+            ],
+            "weaknesses": [
+                "Lacks explicit mention of key required skills: AWS, CI/CD, Django.",
+                "Education level (Master's Degree) does not meet the preferred requirement.",
+                "Significant technical skill gaps and domain misalignment observed."
+            ],
+            "missing_skills": [
+                "AWS",
+                "CI/CD",
+                "Django",
+                "Docker",
+                "FastAPI",
+                "Groq",
+                "Kubernetes",
+                "LangChain",
+                "LlamaIndex",
+                "NLP",
+                "OpenAI",
+                "Pinecone",
+                "PyTorch",
+                "RAG",
+                "Scala",
+                "deep learning",
+                "pgvector",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "recommendation": "Reject",
+            "reasoning": "The candidate is a poor match for this role with a score of 48.65%. There are substantial gaps in technical skills and experience levels. Their profile aligns more with other specialties rather than the AI/Backend requirements."
+        }
+    },
+    {
+        "file_name": "candidate_9_patricia_sterling.pdf",
+        "name": "Patricia Sterling",
+        "email": "pster.pm@comcast.net",
+        "phone": "+1 (555) 901-2345",
+        "skills": [
+            "Agile",
+            "C",
+            "CSPO",
+            "Confluence",
+            "Jira",
+            "Kanban",
+            "PMP",
+            "Project Management",
+            "Scrum"
+        ],
+        "experience_years": 7.0,
+        "education": {
+            "level": 4,
+            "degree": "Master",
+            "text": "Master's Degree"
+        },
+        "certifications": [
+            "PMP",
+            "Scrum",
+            "Certified Scrum"
+        ],
+        "projects": [
+            "EnterpriseLaunch: Successfully delivered a SaaS platform migrations within an 8-month timeline.",
+            "AgileJump: Conducted internal training for 40+ staff on transition to agile framework."
+        ],
+        "raw_text": "Patricia Sterling\nEmail: pster.pm@comcast.net | Phone: +1 (555) 901-2345 | Address: Miami, FL\nSUMMARY\nCertified Project Manager (PMP) with 7 years of experience steering software delivery teams. Proven track record in\nAgile methodologies, scrum ceremonies, budget tracking, and stakeholder communication. Focused on delivering\nprojects on time and in scope.\nEXPERIENCE\nTechnical Project Manager at DeliveryCore (2020 - Present)\n- Managed cross-functional software engineering teams of 12 members.\n- Reduced release cycle time by 20% by implementing Kanban metrics.\n- Communicated project roadmaps and milestones directly to C-level stakeholders.\nScrum Master at Solutions Group (2017 - 2020)\n- Facilitated sprint planning, retrospectives, and daily stand-ups.\n- Shielded team from scope creep and resolved operational impediments.\nEDUCATION\nMaster of Business Administration (MBA) - University of Miami (2017)\nBachelor of Arts in Communications - Florida State University (2014)\nSKILLS\nProject Management, Agile, Scrum, Kanban, Jira, Confluence, PMP, Communication, Risk Management, Budgeting,\nLeadership\nPROJECTS\nEnterpriseLaunch: Successfully delivered a SaaS platform migrations within an 8-month timeline.\nAgileJump: Conducted internal training for 40+ staff on transition to agile framework.\nCERTIFICATIONS\nProject Management Professional (PMP)\nCertified Scrum Product Owner (CSPO)\n\n",
+        "final_score": 39.65,
+        "semantic_score": 36.08,
+        "skill_match_score": 0.0,
+        "skill_match_info": {
+            "score": 0.0,
+            "matched": [],
+            "missing": [
+                "AWS",
+                "CI/CD",
+                "Django",
+                "Docker",
+                "FastAPI",
+                "Git",
+                "Groq",
+                "Kubernetes",
+                "LangChain",
+                "LlamaIndex",
+                "NLP",
+                "OpenAI",
+                "Pinecone",
+                "PostgreSQL",
+                "PyTorch",
+                "Python",
+                "RAG",
+                "SQL",
+                "Scala",
+                "deep learning",
+                "numpy",
+                "pandas",
+                "pgvector",
+                "scikit-learn",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "extra": [
+                "Agile",
+                "C",
+                "CSPO",
+                "Confluence",
+                "Jira",
+                "Kanban",
+                "PMP",
+                "Project Management",
+                "Scrum"
+            ]
+        },
+        "experience_score": 100.0,
+        "education_score": 80.0,
+        "rank": 9,
+        "llm_analysis": {
+            "summary": "Patricia Sterling is a professional presenting 7.0 years of experience and holding a Master's Degree. They exhibit a key skill set in Agile, C, CSPO, Confluence and are evaluated as a 'Reject' candidate for the Senior AI & Python Backend Engineer position.",
+            "strengths": [
+                "Meets or exceeds the required experience threshold with 7.0 years of relevant tenure.",
+                "Holds valuable professional credentials: PMP, Scrum."
+            ],
+            "weaknesses": [
+                "Lacks explicit mention of key required skills: AWS, CI/CD, Django.",
+                "Education level (Master's Degree) does not meet the preferred requirement.",
+                "Significant technical skill gaps and domain misalignment observed."
+            ],
+            "missing_skills": [
+                "AWS",
+                "CI/CD",
+                "Django",
+                "Docker",
+                "FastAPI",
+                "Git",
+                "Groq",
+                "Kubernetes",
+                "LangChain",
+                "LlamaIndex",
+                "NLP",
+                "OpenAI",
+                "Pinecone",
+                "PostgreSQL",
+                "PyTorch",
+                "Python",
+                "RAG",
+                "SQL",
+                "Scala",
+                "deep learning",
+                "numpy",
+                "pandas",
+                "pgvector",
+                "scikit-learn",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "recommendation": "Reject",
+            "reasoning": "The candidate is a poor match for this role with a score of 39.65%. There are substantial gaps in technical skills and experience levels. Their profile aligns more with other specialties rather than the AI/Backend requirements."
+        }
+    },
+    {
+        "file_name": "candidate_8_liam_o'connor.txt",
+        "name": "Liam O'Connor",
+        "email": "liam.oconnor@frontend-studios.com",
+        "phone": "+1 (555) 678-9012",
+        "skills": [
+            "CSS",
+            "Git",
+            "HTML",
+            "Java",
+            "JavaScript",
+            "React",
+            "TailwindCSS",
+            "TypeScript",
+            "Vue.js"
+        ],
+        "experience_years": 5.0,
+        "education": {
+            "level": 3,
+            "degree": "Bachelor",
+            "text": "Bachelor's Degree"
+        },
+        "certifications": [],
+        "projects": [],
+        "raw_text": "Liam O'Connor\nEmail: liam.oconnor@frontend-studios.com | Phone: +1 (555) 678-9012\nAddress: New York, NY\n\n=== SUMMARY ===\nCreative Frontend Developer with 5 years of experience building beautiful, responsive, and accessible web interfaces. Expert in React, TypeScript, and modern CSS frameworks. Experienced with UI/UX prototyping and Webpack.\n\n=== EXPERIENCE ===\nSenior Frontend Developer at PixelPerfect (2021 - Present)\n- Re-architected front-end design system using React and styled-components.\n- Optimized web assets reducing page loading times by 40%.\n- Collaborated with UI/UX designers to translate Figma frames into responsive code.\n\nFrontend Engineer at WebCraft (2019 - 2021)\n- Programmed interactive dashboards using Vue.js and TypeScript.\n- Integrated RESTful APIs with Axios and handled client state using Vuex.\n\n=== EDUCATION ===\nBachelor of Fine Arts in Web Design - Rochester Institute of Technology (2019)\n\n=== SKILLS ===\nHTML, CSS, JavaScript, TypeScript, React, Vue.js, Git, UI/UX, Figma, TailwindCSS, Webpack, Responsive Design\n\n=== PROJECTS ===\nDashBoardX: Client analytics portal built in React and TailwindCSS.\nDrawFlow: Online digital canvas utilizing HTML5 and JavaScript.\n\n=== CERTIFICATIONS ===\nCertified Web Accessibility Specialist (IAAP)\n\n",
+        "final_score": 36.26,
+        "semantic_score": 32.53,
+        "skill_match_score": 3.7,
+        "skill_match_info": {
+            "score": 3.7,
+            "matched": [
+                "Git"
+            ],
+            "missing": [
+                "AWS",
+                "CI/CD",
+                "Django",
+                "Docker",
+                "FastAPI",
+                "Groq",
+                "Kubernetes",
+                "LangChain",
+                "LlamaIndex",
+                "NLP",
+                "OpenAI",
+                "Pinecone",
+                "PostgreSQL",
+                "PyTorch",
+                "Python",
+                "RAG",
+                "SQL",
+                "Scala",
+                "deep learning",
+                "numpy",
+                "pandas",
+                "pgvector",
+                "scikit-learn",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "extra": [
+                "CSS",
+                "HTML",
+                "Java",
+                "JavaScript",
+                "React",
+                "TailwindCSS",
+                "TypeScript",
+                "Vue.js"
+            ]
+        },
+        "experience_score": 100.0,
+        "education_score": 60.0,
+        "rank": 10,
+        "llm_analysis": {
+            "summary": "Liam O'Connor is a professional presenting 5.0 years of experience and holding a Bachelor's Degree. They exhibit a key skill set in CSS, Git, HTML, Java and are evaluated as a 'Reject' candidate for the Senior AI & Python Backend Engineer position.",
+            "strengths": [
+                "Demonstrates proficiency in key required skills: Git.",
+                "Meets or exceeds the required experience threshold with 5.0 years of relevant tenure."
+            ],
+            "weaknesses": [
+                "Lacks explicit mention of key required skills: AWS, CI/CD, Django.",
+                "Education level (Bachelor's Degree) does not meet the preferred requirement.",
+                "Significant technical skill gaps and domain misalignment observed."
+            ],
+            "missing_skills": [
+                "AWS",
+                "CI/CD",
+                "Django",
+                "Docker",
+                "FastAPI",
+                "Groq",
+                "Kubernetes",
+                "LangChain",
+                "LlamaIndex",
+                "NLP",
+                "OpenAI",
+                "Pinecone",
+                "PostgreSQL",
+                "PyTorch",
+                "Python",
+                "RAG",
+                "SQL",
+                "Scala",
+                "deep learning",
+                "numpy",
+                "pandas",
+                "pgvector",
+                "scikit-learn",
+                "semantic search",
+                "sentence-transformers",
+                "vector database"
+            ],
+            "recommendation": "Reject",
+            "reasoning": "The candidate is a poor match for this role with a score of 36.26%. There are substantial gaps in technical skills and experience levels. Their profile aligns more with other specialties rather than the AI/Backend requirements."
+        }
+    }
+]
